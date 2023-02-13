@@ -1,6 +1,6 @@
 # User Personas
 ## User
-Users may be unfamiliar with a neighborhood and want to create crawl routes in order to see what a specific area has to offer. Users may also want to see available crawl routes created by others or receive suggested crawls based on their profile. Users can create a login and start putting together crawl routes based on chosen destinations. Users can also give ratings and reviews on crawl routes created by others.
+In nghbrly, users are allowed to both create and consume crawls to explore new neighborhoods and engage with other users. Users may be unfamiliar with a neighborhood and want to want to see available crawl routes created by others or receive suggested crawls based on their interests. Users can also create crawl routes by picking locations and share their experiences about what specific area has to offer. Users can also give ratings and reviews on crawl routes created by others.
 
 # Epics
 ## Log-in to create and save crawls
