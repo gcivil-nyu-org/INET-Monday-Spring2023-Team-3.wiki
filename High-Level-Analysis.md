@@ -8,25 +8,24 @@
 In nghbrly, users are allowed to both create and consume crawls to explore new neighborhoods and engage with other users. Users may be unfamiliar with a neighborhood and want to want to see available crawl routes created by others or receive suggested crawls based on their interests. Users can also create crawl routes by picking locations and share experiences that a specific area has to offer. Users can also give ratings and reviews on crawl routes created by others.
 
 # Epics
-## Log-in to create and save crawls
-* As a user, I would like to create an account with an email and password so that I can log into it and manage my crawls.
-* As a user, I would like to create my own crawl so that I can share my experience about a specific neighborhood and engage with other users
-* As a user, I would like to save a crawl
-* As a user, I would like to view and edit my saved crawls
-* As a user, I would like to be able to identify my saved crawls with a name, description, and tags
+## Create and Save Crawls
+Users can search and browse multiple destinations in order to create a crawl. Users can choose multiple points on a map and decide for the collection to be a crawl. The user can then the created crawl and give it several pieces of information like a name, description, and tags.
+* As a user, I would like to search for multiple points on a map so that I can decide what will be in my crawl
+* As a user, I would like to save the collection of points as a crawl so that I can keep it in my collection
+* As a user, I would like to give extra information to my saved crawl such as name, summary, description of places, and tags
+* As a user, I would like to view and edit my saved crawls so that I can make changes
+* As a user, I would like to make my crawl private or public so that I can share my experience about a specific neighborhood and engage with other users
+
+## Account Registration
+Users can create an account in the app with an email and password. If a new user, they can select their interests to determine what available crawls will be recommended to them. A new user can also navigate to a FAQ section on how to use the application.
+* As a user, I would like to create an account with an email and password so that I can log into it and manage my crawls
 * As a user, I would like to be able to recover my account via email if I forget my password
 
-## Crawl Search
-Users can explore crawls what other users have designed so that they are not limited to their own crawls.
+## Browse and Search for Crawls
+Users can explore crawls that other users have designed so that they are not limited to their own crawls.
+
+## Ratings and Reviews for Crawls
+Users can give ratings and reviews for crawls that others have created.
 
 ## Randomly Generated Crawls
 User can choose from randomly generated crawls so that they can find a crawl when they're feeling indecisive.
-
-## Private Crawls
-Users can create crawls that are only share with other users of their choosing so that they can cultivate a dedicated following.
-
-## Crawl Information and Stats
-User can learn as much as possible about a crawl upfront. Crawls can have a name, description of destinations, and distance.
-
-## Crawl Manager Role
-User can manage a public crawl so that they can accept or reject other users’ suggestions about their own crawls.
