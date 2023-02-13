@@ -1,6 +1,5 @@
 
-
-![highLevelContextDiagram](https://user-images.githubusercontent.com/37334271/218581711-d74c183a-10c8-4193-86e4-d75298d3422e.png)
+![highLevelContextDiagram](https://user-images.githubusercontent.com/37334271/218581839-dcde67bf-c05b-4a59-b5a2-69544ff74d2a.png)
 
 
 
