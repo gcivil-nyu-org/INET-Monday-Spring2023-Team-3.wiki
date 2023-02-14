@@ -9,7 +9,7 @@ In nghbrly, users are allowed to both create and consume crawls to explore new n
 
 # Epics
 ## Create and Save Crawls
-Users can search and browse multiple destinations in order to create a crawl. Users can choose multiple points on a map and decide for the collection to be a crawl. The user can then the created crawl and give it several pieces of information like a name, description, and tags.
+Users can search and browse multiple destinations in order to create a crawl. Users can choose multiple points on a map and decide for the collection to be a crawl. The user can then save the created crawl and give it several pieces of information like a name, description, and tags.
 * As a user, I would like to search for multiple points on a map so that I can decide what will be in my crawl
 * As a user, I would like to save the collection of points as a crawl so that I can keep it in my collection
 * As a user, I would like to give extra information to my saved crawl such as name, summary, description of places, and tags
